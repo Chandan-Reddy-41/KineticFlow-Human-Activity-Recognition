@@ -1,0 +1,11 @@
+=============================================
+      PRODUCTION CLASSIFICATION REPORT
+=============================================
+              precision    recall  f1-score   support
+
+     Walking       0.99      0.99      0.99      8845
+     Running       0.99      0.99      0.99      8873
+
+    accuracy                           0.99     17718
+   macro avg       0.99      0.99      0.99     17718
+weighted avg       0.99      0.99      0.99     17718

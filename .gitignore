@@ -1,0 +1,53 @@
+# ====================================================================
+# 1. THE BLOCKALL SHIELD (Ignore absolutely everything by default)
+# ====================================================================
+*
+# Keep directory structures intact even if they are empty
+!*/
+
+# ====================================================================
+# 2. ALLOWLISTED FOLDERS & SPECIFIC SUB-FILES
+# ====================================================================
+
+# 📥 data folder: Share the folder itself, but ignore ALL data files inside it
+!data/
+data/*
+
+# 🛠️ src folder: Share ONLY __init__.py and your 5 core engineering files
+!src/
+src/*
+!src/__init__.py
+!src/data_loader.py
+!src/evaluator.py
+!src/model.py
+!src/preprocessor.py
+!src/trainer.py
+
+# 📊 reports folder: Share the folder AND every single performance file inside it
+!reports/
+!reports/**
+
+# 🧪 tests folder: Share ONLY these 3 explicit test scripts
+!tests/
+tests/*
+!tests/test_final_model.py
+!tests/test_model.py
+!tests/test_preprocessor.py
+
+# ====================================================================
+# 3. ALLOWLISTED ROOT PIPELINE FILES
+# ====================================================================
+!.gitignore
+!config.py
+!main.py
+!pytest.ini
+!README.md
+!requirements.txt
+
+# ====================================================================
+# 4. HARD BLOCK FOR SYSTEM & CACHE TRASH (Double-safety fallback)
+# ====================================================================
+**/__pycache__/
+.pytest_cache/
+venv/
+models/
